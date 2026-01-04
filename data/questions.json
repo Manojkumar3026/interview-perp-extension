@@ -1,0 +1,847 @@
+{
+    "roles": {
+        "frontend": {
+            "name": "Frontend Developer",
+            "categories": {
+                "core_concepts": {
+                    "name": "Core Concepts",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "fe_core_1",
+                            "question": "Explain the difference between var, let, and const in JavaScript.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "fe_core_2",
+                            "question": "What is the Virtual DOM and how does it work?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_core_3",
+                            "question": "Explain event delegation in JavaScript.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_core_4",
+                            "question": "What are closures in JavaScript? Provide an example.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_core_5",
+                            "question": "Explain the difference between == and === in JavaScript.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "fe_core_6",
+                            "question": "What is the event loop in JavaScript?",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "fe_core_7",
+                            "question": "Explain promises and async/await in JavaScript.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_core_8",
+                            "question": "What is the difference between null and undefined?",
+                            "difficulty": "easy"
+                        }
+                    ]
+                },
+                "frameworks": {
+                    "name": "Frameworks & Libraries",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "fe_fw_1",
+                            "question": "What are React Hooks? Explain useState and useEffect.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_fw_2",
+                            "question": "Explain the component lifecycle in React.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_fw_3",
+                            "question": "What is Redux and when would you use it?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_fw_4",
+                            "question": "Explain the difference between controlled and uncontrolled components in React.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_fw_5",
+                            "question": "What is prop drilling and how can you avoid it?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_fw_6",
+                            "question": "Explain React Context API and its use cases.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "css": {
+                    "name": "CSS & Styling",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "fe_css_1",
+                            "question": "Explain the CSS Box Model.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "fe_css_2",
+                            "question": "What is Flexbox and how does it work?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_css_3",
+                            "question": "Explain CSS Grid and when to use it over Flexbox.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_css_4",
+                            "question": "What are CSS preprocessors like SASS/SCSS?",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "fe_css_5",
+                            "question": "Explain CSS specificity and the cascade.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "performance": {
+                    "name": "Performance & Optimization",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "fe_perf_1",
+                            "question": "How would you optimize the performance of a React application?",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "fe_perf_2",
+                            "question": "What is lazy loading and code splitting?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_perf_3",
+                            "question": "Explain debouncing and throttling with examples.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_perf_4",
+                            "question": "What are Web Vitals and why are they important?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "fe_beh_1",
+                            "question": "Describe a challenging bug you fixed and how you approached it.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fe_beh_2",
+                            "question": "How do you stay updated with the latest frontend technologies?",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "fe_beh_3",
+                            "question": "Tell me about a time you had to optimize a slow-performing application.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                }
+            }
+        },
+        "backend": {
+            "name": "Backend Developer",
+            "categories": {
+                "core_concepts": {
+                    "name": "Core Concepts",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "be_core_1",
+                            "question": "Explain the difference between REST and GraphQL APIs.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_core_2",
+                            "question": "What is the difference between SQL and NoSQL databases?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_core_3",
+                            "question": "Explain ACID properties in databases.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_core_4",
+                            "question": "What is database indexing and why is it important?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_core_5",
+                            "question": "Explain the concept of middleware in backend frameworks.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_core_6",
+                            "question": "What are HTTP status codes? Explain common ones.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "be_core_7",
+                            "question": "Explain authentication vs authorization.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "frameworks": {
+                    "name": "Frameworks & Tools",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "be_fw_1",
+                            "question": "Explain the MVC architecture pattern.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_fw_2",
+                            "question": "What is ORM and what are its advantages?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_fw_3",
+                            "question": "Explain dependency injection and its benefits.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_fw_4",
+                            "question": "What is the difference between synchronous and asynchronous programming?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "security": {
+                    "name": "Security",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "be_sec_1",
+                            "question": "What is SQL injection and how do you prevent it?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sec_2",
+                            "question": "Explain JWT tokens and how they work.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sec_3",
+                            "question": "What is CORS and why is it important?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sec_4",
+                            "question": "How do you securely store passwords in a database?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sec_5",
+                            "question": "What are common security vulnerabilities (OWASP Top 10)?",
+                            "difficulty": "hard"
+                        }
+                    ]
+                },
+                "system_design": {
+                    "name": "System Design",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "be_sys_1",
+                            "question": "How would you design a URL shortening service?",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "be_sys_2",
+                            "question": "Explain caching strategies and when to use them.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sys_3",
+                            "question": "What is load balancing and how does it work?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_sys_4",
+                            "question": "Explain microservices architecture and its trade-offs.",
+                            "difficulty": "hard"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "be_beh_1",
+                            "question": "Describe a time you optimized database query performance.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_beh_2",
+                            "question": "How do you handle production incidents?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "be_beh_3",
+                            "question": "Tell me about a time you had to make a technical trade-off decision.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                }
+            }
+        },
+        "fullstack": {
+            "name": "Full Stack Developer",
+            "categories": {
+                "frontend": {
+                    "name": "Frontend Skills",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "fs_fe_1",
+                            "question": "How do you manage state in a full-stack application?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_fe_2",
+                            "question": "Explain server-side rendering vs client-side rendering.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_fe_3",
+                            "question": "What is Next.js and what problems does it solve?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "backend": {
+                    "name": "Backend Skills",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "fs_be_1",
+                            "question": "How do you design RESTful APIs?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_be_2",
+                            "question": "Explain database normalization and denormalization.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_be_3",
+                            "question": "What is the N+1 query problem and how do you solve it?",
+                            "difficulty": "hard"
+                        }
+                    ]
+                },
+                "integration": {
+                    "name": "Full Stack Integration",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "fs_int_1",
+                            "question": "How do you handle file uploads in a full-stack application?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_int_2",
+                            "question": "Explain how you would implement real-time features (WebSockets, SSE).",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "fs_int_3",
+                            "question": "How do you handle authentication across frontend and backend?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_int_4",
+                            "question": "Describe your approach to error handling in a full-stack app.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "deployment": {
+                    "name": "Deployment & DevOps",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "fs_dep_1",
+                            "question": "How do you deploy a full-stack application?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_dep_2",
+                            "question": "Explain CI/CD pipelines and their importance.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_dep_3",
+                            "question": "What is containerization and why use Docker?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "fs_beh_1",
+                            "question": "Describe a full-stack project you built from scratch.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "fs_beh_2",
+                            "question": "How do you prioritize between frontend and backend tasks?",
+                            "difficulty": "easy"
+                        }
+                    ]
+                }
+            }
+        },
+        "data-analyst": {
+            "name": "Data Analyst",
+            "categories": {
+                "sql": {
+                    "name": "SQL & Databases",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "da_sql_1",
+                            "question": "Explain the difference between INNER JOIN, LEFT JOIN, and RIGHT JOIN.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_sql_2",
+                            "question": "What is a subquery and when would you use it?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_sql_3",
+                            "question": "Explain GROUP BY and HAVING clauses.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_sql_4",
+                            "question": "What are window functions in SQL?",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "da_sql_5",
+                            "question": "How do you optimize slow SQL queries?",
+                            "difficulty": "hard"
+                        }
+                    ]
+                },
+                "statistics": {
+                    "name": "Statistics & Analysis",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "da_stat_1",
+                            "question": "Explain the difference between mean, median, and mode.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "da_stat_2",
+                            "question": "What is correlation vs causation?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_stat_3",
+                            "question": "Explain hypothesis testing and p-values.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_stat_4",
+                            "question": "What is A/B testing and how do you analyze results?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "tools": {
+                    "name": "Tools & Technologies",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "da_tool_1",
+                            "question": "How do you use Python/Pandas for data analysis?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_tool_2",
+                            "question": "Explain your experience with data visualization tools (Tableau, Power BI).",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_tool_3",
+                            "question": "What is ETL and how have you worked with it?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "business": {
+                    "name": "Business & Communication",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "da_bus_1",
+                            "question": "How do you translate business requirements into analytical questions?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_bus_2",
+                            "question": "Describe how you present data insights to non-technical stakeholders.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_bus_3",
+                            "question": "What metrics would you track for an e-commerce business?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "da_beh_1",
+                            "question": "Tell me about a time you found an unexpected insight in data.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "da_beh_2",
+                            "question": "How do you handle incomplete or messy data?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                }
+            }
+        },
+        "qa": {
+            "name": "QA / Automation Engineer",
+            "categories": {
+                "fundamentals": {
+                    "name": "Testing Fundamentals",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "qa_fund_1",
+                            "question": "Explain the difference between manual and automated testing.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "qa_fund_2",
+                            "question": "What are the different types of testing (unit, integration, E2E)?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_fund_3",
+                            "question": "Explain the testing pyramid.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_fund_4",
+                            "question": "What is regression testing and when is it performed?",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "qa_fund_5",
+                            "question": "Explain black box vs white box testing.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "automation": {
+                    "name": "Test Automation",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "qa_auto_1",
+                            "question": "What automation frameworks have you worked with (Selenium, Cypress, etc.)?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_auto_2",
+                            "question": "How do you handle flaky tests?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_auto_3",
+                            "question": "Explain Page Object Model (POM) pattern.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_auto_4",
+                            "question": "How do you decide what to automate vs test manually?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "api_testing": {
+                    "name": "API Testing",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "qa_api_1",
+                            "question": "How do you test REST APIs?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_api_2",
+                            "question": "What tools do you use for API testing (Postman, REST Assured)?",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "qa_api_3",
+                            "question": "How do you validate API responses?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "cicd": {
+                    "name": "CI/CD & DevOps",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "qa_cicd_1",
+                            "question": "How do you integrate tests into CI/CD pipelines?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_cicd_2",
+                            "question": "What is continuous testing?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "qa_beh_1",
+                            "question": "Describe a critical bug you found and how you reported it.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "qa_beh_2",
+                            "question": "How do you prioritize testing when time is limited?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                }
+            }
+        },
+        "devops": {
+            "name": "DevOps Engineer",
+            "categories": {
+                "fundamentals": {
+                    "name": "DevOps Fundamentals",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "do_fund_1",
+                            "question": "Explain the DevOps culture and its principles.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_fund_2",
+                            "question": "What is Infrastructure as Code (IaC)?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_fund_3",
+                            "question": "Explain the CI/CD pipeline and its stages.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "containerization": {
+                    "name": "Containers & Orchestration",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "do_cont_1",
+                            "question": "What is Docker and how does it work?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_cont_2",
+                            "question": "Explain Kubernetes architecture and key components.",
+                            "difficulty": "hard"
+                        },
+                        {
+                            "id": "do_cont_3",
+                            "question": "What is the difference between Docker Compose and Kubernetes?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_cont_4",
+                            "question": "How do you handle secrets in containerized applications?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "cloud": {
+                    "name": "Cloud Platforms",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "do_cloud_1",
+                            "question": "Explain the difference between IaaS, PaaS, and SaaS.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_cloud_2",
+                            "question": "What AWS/Azure/GCP services have you worked with?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_cloud_3",
+                            "question": "How do you implement auto-scaling in the cloud?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "monitoring": {
+                    "name": "Monitoring & Logging",
+                    "priority": "medium",
+                    "questions": [
+                        {
+                            "id": "do_mon_1",
+                            "question": "What monitoring tools have you used (Prometheus, Grafana, etc.)?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_mon_2",
+                            "question": "How do you implement centralized logging?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_mon_3",
+                            "question": "Explain observability and its three pillars.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "low",
+                    "questions": [
+                        {
+                            "id": "do_beh_1",
+                            "question": "Describe a time you resolved a production outage.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "do_beh_2",
+                            "question": "How do you balance speed of delivery with system stability?",
+                            "difficulty": "medium"
+                        }
+                    ]
+                }
+            }
+        },
+        "general": {
+            "name": "General Software Engineer",
+            "categories": {
+                "fundamentals": {
+                    "name": "Programming Fundamentals",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "gen_fund_1",
+                            "question": "Explain Object-Oriented Programming principles.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "gen_fund_2",
+                            "question": "What are data structures and why are they important?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "gen_fund_3",
+                            "question": "Explain time and space complexity (Big O notation).",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "problem_solving": {
+                    "name": "Problem Solving",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "gen_prob_1",
+                            "question": "How do you approach solving a coding problem?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "gen_prob_2",
+                            "question": "Explain your debugging process.",
+                            "difficulty": "medium"
+                        }
+                    ]
+                },
+                "behavioral": {
+                    "name": "Behavioral Questions",
+                    "priority": "high",
+                    "questions": [
+                        {
+                            "id": "gen_beh_1",
+                            "question": "Tell me about yourself and your experience.",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "gen_beh_2",
+                            "question": "Why do you want to work for our company?",
+                            "difficulty": "easy"
+                        },
+                        {
+                            "id": "gen_beh_3",
+                            "question": "Describe a challenging project you worked on.",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "gen_beh_4",
+                            "question": "How do you handle disagreements with team members?",
+                            "difficulty": "medium"
+                        },
+                        {
+                            "id": "gen_beh_5",
+                            "question": "Where do you see yourself in 5 years?",
+                            "difficulty": "easy"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,443 @@
+{
+    "companies": {
+        "google": {
+            "name": "Google",
+            "aliases": [
+                "Google LLC",
+                "Alphabet",
+                "Google Inc"
+            ],
+            "interviewProcess": {
+                "rounds": 4,
+                "duration": "4-6 weeks",
+                "stages": [
+                    "Phone Screen (45 min)",
+                    "Technical Phone Interview (45 min)",
+                    "Onsite Interviews (4-5 rounds)",
+                    "Hiring Committee Review"
+                ]
+            },
+            "focusAreas": [
+                "Data Structures & Algorithms",
+                "System Design",
+                "Googleyness & Leadership",
+                "Role-Related Knowledge"
+            ],
+            "commonQuestions": [
+                "Design a URL shortener",
+                "Implement LRU Cache",
+                "Design Google Search autocomplete",
+                "Tell me about a time you disagreed with your manager"
+            ],
+            "tips": [
+                "Focus heavily on algorithms and data structures",
+                "Practice system design for senior roles",
+                "Demonstrate 'Googleyness' - collaboration and innovation",
+                "Use STAR method for behavioral questions",
+                "Ask clarifying questions before coding"
+            ],
+            "culture": "Innovation-driven, data-focused, collaborative",
+            "techStack": [
+                "C++",
+                "Java",
+                "Python",
+                "Go",
+                "JavaScript"
+            ]
+        },
+        "amazon": {
+            "name": "Amazon",
+            "aliases": [
+                "Amazon.com",
+                "AWS",
+                "Amazon Web Services"
+            ],
+            "interviewProcess": {
+                "rounds": 5,
+                "duration": "3-4 weeks",
+                "stages": [
+                    "Online Assessment",
+                    "Phone Screen (1 hour)",
+                    "Onsite Loop (5 interviews)",
+                    "Bar Raiser Interview"
+                ]
+            },
+            "focusAreas": [
+                "Leadership Principles",
+                "Data Structures & Algorithms",
+                "System Design",
+                "Behavioral Questions"
+            ],
+            "commonQuestions": [
+                "Design Amazon's recommendation system",
+                "Tell me about a time you failed",
+                "Implement a binary search tree",
+                "How would you handle a difficult customer?"
+            ],
+            "tips": [
+                "Study all 16 Leadership Principles thoroughly",
+                "Prepare STAR stories for each principle",
+                "Focus on customer obsession in answers",
+                "Practice coding under time pressure",
+                "Be ready to dive deep into technical details"
+            ],
+            "culture": "Customer-obsessed, high ownership, data-driven",
+            "techStack": [
+                "Java",
+                "Python",
+                "C++",
+                "AWS",
+                "JavaScript"
+            ]
+        },
+        "microsoft": {
+            "name": "Microsoft",
+            "aliases": [
+                "Microsoft Corporation",
+                "MSFT"
+            ],
+            "interviewProcess": {
+                "rounds": 4,
+                "duration": "4-5 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen",
+                    "Onsite Interviews (4-5 rounds)",
+                    "As Appropriate (AA) Interview"
+                ]
+            },
+            "focusAreas": [
+                "Problem Solving",
+                "Coding & Algorithms",
+                "System Design",
+                "Growth Mindset"
+            ],
+            "commonQuestions": [
+                "Design Microsoft Teams",
+                "Reverse a linked list",
+                "Tell me about a time you learned from failure",
+                "How would you improve Office 365?"
+            ],
+            "tips": [
+                "Demonstrate growth mindset and learning ability",
+                "Show collaboration and teamwork",
+                "Practice with .NET and Azure if relevant",
+                "Be prepared to discuss Microsoft products",
+                "Focus on scalability in system design"
+            ],
+            "culture": "Growth mindset, inclusive, innovation-focused",
+            "techStack": [
+                "C#",
+                ".NET",
+                "Azure",
+                "TypeScript",
+                "Python"
+            ]
+        },
+        "meta": {
+            "name": "Meta",
+            "aliases": [
+                "Facebook",
+                "Meta Platforms",
+                "Instagram",
+                "WhatsApp"
+            ],
+            "interviewProcess": {
+                "rounds": 5,
+                "duration": "4-6 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen (2 rounds)",
+                    "Onsite Interviews (2 coding, 1 system design, 1 behavioral)",
+                    "Hiring Committee"
+                ]
+            },
+            "focusAreas": [
+                "Coding & Algorithms",
+                "System Design",
+                "Behavioral (Jedi)",
+                "Product Sense"
+            ],
+            "commonQuestions": [
+                "Design Facebook News Feed",
+                "Implement a graph algorithm",
+                "Tell me about a time you influenced without authority",
+                "Design Instagram Stories"
+            ],
+            "tips": [
+                "Focus on impact and scale in your stories",
+                "Practice graph and tree problems heavily",
+                "Understand Meta's products deeply",
+                "Demonstrate 'Move Fast' mentality",
+                "Prepare for behavioral 'Jedi' rounds"
+            ],
+            "culture": "Move fast, impact-driven, bold",
+            "techStack": [
+                "React",
+                "Python",
+                "C++",
+                "Hack",
+                "GraphQL"
+            ]
+        },
+        "apple": {
+            "name": "Apple",
+            "aliases": [
+                "Apple Inc"
+            ],
+            "interviewProcess": {
+                "rounds": 6,
+                "duration": "4-8 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen",
+                    "Take-home Assignment (sometimes)",
+                    "Onsite Interviews (6-8 rounds)",
+                    "Final Review"
+                ]
+            },
+            "focusAreas": [
+                "Product Quality",
+                "Attention to Detail",
+                "Algorithms & Data Structures",
+                "Domain Expertise"
+            ],
+            "commonQuestions": [
+                "Design iOS notification system",
+                "Optimize memory usage in iOS app",
+                "Tell me about attention to detail in your work",
+                "How would you improve Siri?"
+            ],
+            "tips": [
+                "Emphasize quality over speed",
+                "Show passion for Apple products",
+                "Demonstrate attention to detail",
+                "Prepare for longer interview process",
+                "Focus on user experience in answers"
+            ],
+            "culture": "Excellence-driven, secretive, design-focused",
+            "techStack": [
+                "Swift",
+                "Objective-C",
+                "C++",
+                "Python",
+                "Metal"
+            ]
+        },
+        "netflix": {
+            "name": "Netflix",
+            "aliases": [
+                "Netflix Inc"
+            ],
+            "interviewProcess": {
+                "rounds": 4,
+                "duration": "3-5 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Hiring Manager Screen",
+                    "Technical Interviews (2-3 rounds)",
+                    "Culture Fit Interview"
+                ]
+            },
+            "focusAreas": [
+                "Culture Fit",
+                "Technical Excellence",
+                "Independent Decision Making",
+                "Context over Control"
+            ],
+            "commonQuestions": [
+                "Design Netflix recommendation engine",
+                "How do you handle ambiguity?",
+                "Tell me about a time you made a tough decision",
+                "Optimize video streaming performance"
+            ],
+            "tips": [
+                "Study Netflix culture deck thoroughly",
+                "Demonstrate high performance and independence",
+                "Show ability to make decisions with context",
+                "Focus on impact and results",
+                "Be ready for candid feedback discussions"
+            ],
+            "culture": "Freedom & responsibility, high performance, candid",
+            "techStack": [
+                "Java",
+                "Python",
+                "Node.js",
+                "AWS",
+                "React"
+            ]
+        },
+        "tesla": {
+            "name": "Tesla",
+            "aliases": [
+                "Tesla Inc",
+                "Tesla Motors"
+            ],
+            "interviewProcess": {
+                "rounds": 4,
+                "duration": "2-4 weeks",
+                "stages": [
+                    "Phone Screen",
+                    "Technical Assessment",
+                    "Onsite Interviews (3-4 rounds)",
+                    "Final Interview with Manager"
+                ]
+            },
+            "focusAreas": [
+                "Problem Solving",
+                "Hands-on Experience",
+                "Passion for Mission",
+                "Fast-paced Execution"
+            ],
+            "commonQuestions": [
+                "How would you optimize battery performance?",
+                "Design a charging station network",
+                "Tell me about a challenging project",
+                "Why Tesla?"
+            ],
+            "tips": [
+                "Show passion for sustainable energy",
+                "Demonstrate hands-on technical skills",
+                "Be ready for fast-paced environment",
+                "Focus on practical solutions",
+                "Prepare for technical deep dives"
+            ],
+            "culture": "Mission-driven, fast-paced, innovative",
+            "techStack": [
+                "Python",
+                "C++",
+                "Embedded Systems",
+                "AI/ML"
+            ]
+        },
+        "uber": {
+            "name": "Uber",
+            "aliases": [
+                "Uber Technologies"
+            ],
+            "interviewProcess": {
+                "rounds": 5,
+                "duration": "3-4 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen",
+                    "Onsite Interviews (4 rounds)",
+                    "Hiring Committee"
+                ]
+            },
+            "focusAreas": [
+                "Algorithms & Data Structures",
+                "System Design",
+                "Behavioral",
+                "Domain Knowledge"
+            ],
+            "commonQuestions": [
+                "Design Uber's dispatch system",
+                "Implement surge pricing algorithm",
+                "Tell me about handling conflict",
+                "Optimize route matching"
+            ],
+            "tips": [
+                "Understand marketplace dynamics",
+                "Focus on scalability and real-time systems",
+                "Demonstrate customer empathy",
+                "Prepare for geo-spatial problems",
+                "Show ability to work in ambiguity"
+            ],
+            "culture": "Move fast, customer-centric, data-driven",
+            "techStack": [
+                "Go",
+                "Java",
+                "Python",
+                "Node.js",
+                "React"
+            ]
+        },
+        "airbnb": {
+            "name": "Airbnb",
+            "aliases": [
+                "Airbnb Inc"
+            ],
+            "interviewProcess": {
+                "rounds": 6,
+                "duration": "4-6 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen",
+                    "Coding Challenge",
+                    "Onsite Interviews (5-6 rounds)",
+                    "Cross-functional Review"
+                ]
+            },
+            "focusAreas": [
+                "Core Values",
+                "Coding & Algorithms",
+                "System Design",
+                "Product Thinking"
+            ],
+            "commonQuestions": [
+                "Design Airbnb search",
+                "Implement calendar availability",
+                "Tell me about championing a mission",
+                "How would you improve host experience?"
+            ],
+            "tips": [
+                "Study Airbnb's core values deeply",
+                "Show passion for travel and community",
+                "Demonstrate product thinking",
+                "Focus on user experience",
+                "Prepare for values-based questions"
+            ],
+            "culture": "Belong anywhere, mission-driven, creative",
+            "techStack": [
+                "React",
+                "Ruby on Rails",
+                "Java",
+                "AWS"
+            ]
+        },
+        "linkedin": {
+            "name": "LinkedIn",
+            "aliases": [
+                "LinkedIn Corporation"
+            ],
+            "interviewProcess": {
+                "rounds": 4,
+                "duration": "3-4 weeks",
+                "stages": [
+                    "Recruiter Screen",
+                    "Technical Phone Screen",
+                    "Onsite Interviews (4 rounds)",
+                    "Hiring Manager Review"
+                ]
+            },
+            "focusAreas": [
+                "Algorithms & Data Structures",
+                "System Design",
+                "Behavioral",
+                "Professional Network Understanding"
+            ],
+            "commonQuestions": [
+                "Design LinkedIn feed",
+                "Implement connection suggestions",
+                "Tell me about building relationships",
+                "How would you improve LinkedIn?"
+            ],
+            "tips": [
+                "Understand professional networking dynamics",
+                "Focus on relationship building in stories",
+                "Demonstrate collaboration skills",
+                "Prepare for graph-related problems",
+                "Show understanding of B2B and B2C"
+            ],
+            "culture": "Transformation, integrity, collaboration",
+            "techStack": [
+                "Java",
+                "Scala",
+                "Python",
+                "React",
+                "Kafka"
+            ]
+        }
+    }
+}

@@ -1,0 +1,198 @@
+// Mock Interview Integration for sidepanel.js
+// Add these functions to sidepanel.js
+
+// ===== MOCK INTERVIEW FUNCTIONS =====
+
+// Handle start mock interview
+function handleStartMockInterview() {
+    if (!currentQuestions || currentQuestions.length === 0) {
+        alert('No questions available. Please load a job posting first.');
+        return;
+    }
+
+    // Ask for duration and question count
+    const duration = prompt('Interview duration in minutes (default: 30):', '30');
+    if (!duration) return;
+    
+    const questionCount = prompt(`Number of questions (max: ${currentQuestions.length}):`, '10');
+    if (!questionCount) return;
+
+    const durationNum = parseInt(duration);
+    const questionCountNum = parseInt(questionCount);
+
+    if (isNaN(durationNum) || durationNum <= 0 || isNaN(questionCountNum) || questionCountNum <= 0) {
+        alert('Please enter valid numbers');
+        return;
+    }
+
+    // Start mock interview
+    const started = startMockInterview(currentQuestions, durationNum, questionCountNum);
+    
+    if (started) {
+        openMockInterviewModal();
+        startMockTimer();
+        renderCurrentMockQuestion();
+    }
+}
+
+// Open mock interview modal
+function openMockInterviewModal() {
+    elements.mockInterviewModal.style.display = 'flex';
+    
+    // Setup event listeners
+    elements.closeMockBtn.addEventListener('click', confirmEndMockInterview);
+    elements.mockPrevBtn.addEventListener('click', handleMockPrevious);
+    elements.mockNextBtn.addEventListener('click', handleMockNext);
+    elements.mockEndBtn.addEventListener('click', confirmEndMockInterview);
+    
+    // Save answer on input
+    elements.mockAnswer.addEventListener('input', () => {
+        saveMockAnswer(elements.mockAnswer.value);
+    });
+}
+
+// Close mock interview modal
+function closeMockInterviewModal() {
+    elements.mockInterviewModal.style.display = 'none';
+    
+    // Clear timer
+    if (mockInterviewState.timerInterval) {
+        clearInterval(mockInterviewState.timerInterval);
+    }
+}
+
+// Start mock timer
+function startMockTimer() {
+    // Update timer every second
+    mockInterviewState.timerInterval = setInterval(() => {
+        const remaining = getRemainingTime();
+        elements.mockTimer.textContent = formatTime(remaining);
+        
+        // Change color when time is running out
+        if (remaining < 300) { // Less than 5 minutes
+            elements.mockTimer.style.color = '#f59e0b';
+        }
+        if (remaining < 60) { // Less than 1 minute
+            elements.mockTimer.style.color = '#ef4444';
+        }
+        
+        // End interview when time runs out
+        if (remaining <= 0) {
+            alert('Time is up!');
+            handleEndMockInterview();
+        }
+    }, 1000);
+}
+
+// Render current mock question
+function renderCurrentMockQuestion() {
+    const question = getCurrentMockQuestion();
+    if (!question) return;
+
+    const progress = getMockProgress();
+    
+    // Update UI
+    elements.mockProgress.textContent = `Question ${progress.current} of ${progress.total}`;
+    elements.mockCategory.textContent = question.category || 'General';
+    elements.mockDifficulty.textContent = question.difficulty || 'medium';
+    elements.mockDifficulty.className = `mock-difficulty ${question.difficulty || 'medium'}`;
+    elements.mockQuestionText.textContent = question.question;
+    
+    // Load saved answer
+    const currentAnswer = mockInterviewState.answers[mockInterviewState.currentQuestionIndex];
+    elements.mockAnswer.value = currentAnswer.notes || '';
+    
+    // Update button states
+    elements.mockPrevBtn.disabled = mockInterviewState.currentQuestionIndex === 0;
+    elements.mockNextBtn.textContent = mockInterviewState.currentQuestionIndex === mockInterviewState.questions.length - 1 
+        ? 'Finish' 
+        : 'Next →';
+}
+
+// Handle previous question
+function handleMockPrevious() {
+    if (previousMockQuestion()) {
+        renderCurrentMockQuestion();
+    }
+}
+
+// Handle next question
+function handleMockNext() {
+    // Save current answer
+    saveMockAnswer(elements.mockAnswer.value);
+    
+    // Check if this is the last question
+    if (mockInterviewState.currentQuestionIndex === mockInterviewState.questions.length - 1) {
+        handleEndMockInterview();
+    } else if (nextMockQuestion()) {
+        renderCurrentMockQuestion();
+    }
+}
+
+// Confirm end mock interview
+function confirmEndMockInterview() {
+    if (confirm('Are you sure you want to end the mock interview?')) {
+        handleEndMockInterview();
+    }
+}
+
+// Handle end mock interview
+function handleEndMockInterview() {
+    const summary = endMockInterview();
+    closeMockInterviewModal();
+    
+    if (summary) {
+        showMockInterviewSummary(summary);
+    }
+}
+
+// Show mock interview summary
+function showMockInterviewSummary(summary) {
+    const totalMinutes = Math.floor(summary.totalTime / 60000);
+    const totalSeconds = Math.floor((summary.totalTime % 60000) / 1000);
+    
+    const summaryHTML = `
+        <div style="padding: 2rem; max-width: 600px; margin: 0 auto;">
+            <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-light);">
+                🎉 Mock Interview Complete!
+            </h2>
+            
+            <div style="background: var(--glass-bg); padding: 1.5rem; border-radius: var(--radius-lg); margin-bottom: 1.5rem;">
+                <h3 style="margin-bottom: 1rem;">Performance Summary</h3>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                    <div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem;">Questions Answered</div>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-light);">
+                            ${summary.questionsAnswered} / ${summary.totalQuestions}
+                        </div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem;">Completion Rate</div>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--success);">
+                            ${summary.completionRate.toFixed(0)}%
+                        </div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem;">Total Time</div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">
+                            ${totalMinutes}m ${totalSeconds}s
+                        </div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem;">Avg Time/Question</div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">
+                            ${Math.floor(summary.averageTimePerQuestion / 1000)}s
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="btn-primary" onclick="location.reload()">Start Another Interview</button>
+            </div>
+        </div>
+    `;
+    
+    // Show summary in main container
+    elements.tabContent.innerHTML = summaryHTML;
+}

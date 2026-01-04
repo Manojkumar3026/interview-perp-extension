@@ -1,0 +1,78 @@
+{
+    "manifest_version": 3,
+    "name": "Interview Prep Buddy",
+    "version": "1.0.1",
+    "description": "Automatically detect job roles and display role-specific interview questions, key topics, and preparation tips.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": [
+        "storage",
+        "sidePanel",
+        "activeTab",
+        "alarms",
+        "notifications"
+    ],
+    "host_permissions": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*",
+        "https://*.indeed.com/*",
+        "https://www.glassdoor.com/*",
+        "https://glassdoor.com/*",
+        "https://*.glassdoor.com/*",
+        "https://www.monster.com/*",
+        "https://*.monster.com/*",
+        "https://www.ziprecruiter.com/*",
+        "https://*.ziprecruiter.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.linkedin.com/jobs/*",
+                "https://linkedin.com/jobs/*",
+                "https://*.indeed.com/*",
+                "https://www.glassdoor.com/*",
+                "https://glassdoor.com/*",
+                "https://*.glassdoor.com/*",
+                "https://www.monster.com/job-openings/*",
+                "https://*.monster.com/job-openings/*",
+                "https://www.ziprecruiter.com/c/*",
+                "https://*.ziprecruiter.com/c/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "action": {
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        },
+        "default_title": "Interview Prep Buddy"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "data/questions.json",
+                "data/company-patterns.json",
+                "utils/gemini-api.js",
+                "utils/pdf-export.js",
+                "utils/mock-interview.js"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
